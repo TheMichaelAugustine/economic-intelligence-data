@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Economic Intelligence reference reading",
+  "type": "object",
+  "required": ["primitive", "source_code", "as_of", "unit", "freshness_days"],
+  "properties": {
+    "primitive": {"type": "string"},
+    "source_code": {"type": "string"},
+    "geography": {"type": "string"},
+    "as_of": {"type": "string", "format": "date"},
+    "window": {"type": "string"},
+    "lag": {"type": "string"},
+    "unit": {"type": "string"},
+    "value": {"type": ["number", "null"]},
+    "freshness_days": {"type": "number"},
+    "confirmation_status": {"type": "string", "enum": ["candidate", "confirmed", "stale", "paused"]}
+  }
+}
