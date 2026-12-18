@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Economic Intelligence source record",
+  "type": "object",
+  "required": ["source_code", "name", "institution_or_provider", "access_status"],
+  "properties": {
+    "source_code": {"type": "string"},
+    "name": {"type": "string"},
+    "institution_or_provider": {"type": "string"},
+    "access_status": {"type": "string", "enum": ["public", "licensed", "pending", "inactive"]},
+    "publication_rhythm": {"type": "string"},
+    "terms_reference": {"type": ["string", "null"]},
+    "validation_owner": {"type": ["string", "null"]}
+  }
+}

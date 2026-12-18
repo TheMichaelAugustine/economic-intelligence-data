@@ -1,0 +1,9 @@
+flowchart LR
+    S[Named source] --> E[Extract candidate]
+    E --> V[Validate against source]
+    V --> H[Human confirmation]
+    H --> R[Reference store]
+    R --> F[Freshness check]
+    F --> X[Class X Economy Card]
+    R --> C[Class C contextual reading]
+    F --> P[Pause when stale]

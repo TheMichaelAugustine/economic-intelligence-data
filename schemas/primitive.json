@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Economic Intelligence primitive",
+  "type": "object",
+  "required": ["id", "name", "source_codes", "geography", "freshness_rule"],
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"type": "string"},
+    "source_codes": {"type": "array", "items": {"type": "string"}},
+    "geography": {"type": "string"},
+    "window": {"type": "string"},
+    "lag": {"type": "string"},
+    "freshness_rule": {"type": "string"},
+    "status": {"type": "string", "enum": ["proposed", "validated", "active", "paused"]}
+  }
+}
